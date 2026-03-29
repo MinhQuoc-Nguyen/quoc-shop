@@ -1,0 +1,12 @@
+{
+  "name": "quoc-shop",
+  "version": "1.0.0",
+  "description": "Quốc Shop - Trang web bán giày",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
